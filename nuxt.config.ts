@@ -1,7 +1,7 @@
 /**
  * @file nuxt.config.ts
  *
- * @version 1.0.0
+ * @version 3.3.0
  * @author BleckWolf25
  * @license MIT
  *
