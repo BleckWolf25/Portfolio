@@ -1,12 +1,12 @@
 <template>
-  <!--
-    index.vue - Main Portfolio Page
-
-    Renders all the semantic sections of the portfolio sequentially.
-    Data is imported statically from the data directory and passed as props
-    to the respective sections.
-  -->
   <div>
+    <!--
+      index.vue - Main Portfolio Page
+
+      Renders all the semantic sections of the portfolio sequentially.
+      Data is imported statically from the data directory and passed as props
+      to the respective sections.
+    -->
     <HeroSection />
     <AboutSection />
     <WhatIBuildSection />
