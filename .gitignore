@@ -190,4 +190,9 @@ dist
 .flaskenv*
 !.env.project
 !.env.vault
+!.envrc
 dist/
+
+# Nix
+.direnv/
+.corepack/
